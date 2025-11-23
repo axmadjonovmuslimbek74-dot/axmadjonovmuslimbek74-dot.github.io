@@ -1,0 +1,28 @@
+.head {
+    font-family:Arial, Helvetica, sans-serif;
+    margin-left: 10px;
+}
+
+.title {
+    color: red;
+}
+
+.h_text {
+    color: #585ec4;
+}
+
+.head_image{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.imge_part1 {
+    display: flex;
+    justify-content: flex-start;
+    margin-right: 5px;
+}
+
+.image_text {
+    margin-top: 233px;
+    margin-right: 4px;
+}
